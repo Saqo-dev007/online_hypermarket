@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HyperMarket</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>HyperMarket</h1>
+        <div class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Filter Categories</h2>
+            <div class="search-box">
+                <input type="text" id="categorySearch" placeholder="Search categories..." />
+            </div>
+            <div class="categories" id="categoriesList"></div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <section class="hero">
+                <h2>Welcome to HyperMarket</h2>
+                <p>Find everything you need, from fashion to electronics, in one place.</p>
+            </section>
+
+            <section class="products-section" id="productsSection">
+                <!-- Products will load here -->
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        &copy; 2025 HyperMarket. All rights reserved.
+    </footer>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-window" id="modalWindow">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content" id="modalContent">
+                <!-- Product details will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/index.js"></script>
+    <!-- <script type="module" src="./js/goToCart.js"></script> -->
+    <!-- <script type="module" src="./js/attachCardEvents.js"></script> -->
+</body>
+
+</html>
